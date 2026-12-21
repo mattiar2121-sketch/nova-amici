@@ -1,9 +1,9 @@
 {
  "v": 1,
- "t": 1797871302,
+ "t": 1797871355,
  "licenze": {
   "573a55490144": {
-   "s": "attiva",
+   "s": "rimossa",
    "scade": 65535,
    "liv": 1
   }
@@ -14,5 +14,5 @@
   "sha256": "1d40f4b40940f431de865c36ab294d0cc93df559dbc62841315543a899226f28",
   "dim": 737210
  },
- "firma": "8CpPNyx1C3AaEqnDsczlXgLbRgNYwO76Cop/c/GS2D6HVdK3nTsuvPrCa9Gp4Jbyj/62dDf25xigiJg+WzfRCA=="
+ "firma": "hHt+25xumz6NDBwUNlOZReN7xuUR0SE8Ci45GZueVVzwiRTUtlgfJStDCrMiSG0Nk+NEAjvSox0szyHr0o2ACA=="
 }
