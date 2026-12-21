@@ -1,6 +1,6 @@
 {
  "v": 1,
- "t": 1797867391,
+ "t": 1797870145,
  "licenze": {
   "573a55490144": {
    "s": "attiva",
@@ -9,10 +9,10 @@
   }
  },
  "agg": {
-  "build": "2026-12-21 16:08",
-  "file": "pacchetti/nova-202612211608.zip",
-  "sha256": "cf86deec2cde872e501a169a14f9dcb35137a6799acc627a0088e3f989fc55a8",
-  "dim": 727068
+  "build": "2026-12-21 17:14",
+  "file": "pacchetti/nova-202612211714.zip",
+  "sha256": "1d40f4b40940f431de865c36ab294d0cc93df559dbc62841315543a899226f28",
+  "dim": 737210
  },
- "firma": "FfcSmdbrwm1f9HIHWnQuxF6NoXyxtub7XUjGRR124NJAB1YTcNjjqBINy8/4INlYvArruZ/5HWKEbBY7ru6ZCw=="
+ "firma": "r5AnDI3i35MKW5rWqhrW2nX9hLtp+UbFsw2UDxBwNraUramNUbaaqUWWwIMAw01jZB/XN5IcoCwHW31pyfuKDA=="
 }
