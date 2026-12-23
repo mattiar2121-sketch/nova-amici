@@ -1,6 +1,6 @@
 {
  "v": 1,
- "t": 1798040993,
+ "t": 1798041047,
  "licenze": {
   "573a55490144": {
    "s": "rimossa",
@@ -29,10 +29,10 @@
   }
  },
  "agg": {
-  "build": "2026-12-22 17:20",
-  "file": "pacchetti/nova-202612221720.zip",
-  "sha256": "3b82f219af0548fd8029403b6d641eb55f073219103c4d2ae68d635d8e58977e",
-  "dim": 1035489
+  "build": "2026-12-23 00:51",
+  "file": "pacchetti/nova-202612230051.zip",
+  "sha256": "7a0edab51d820243efbd5dbaa9257452e42ccd164a3f6825cf414ad7485b8609",
+  "dim": 1324099
  },
- "firma": "/vwjqhn1XU/t+Qgxnj/Csexjen2RVrlOMAp8dyNc5k4qqfuW0XPFEj45qmvpNBYtpOtwOQdRh4mi4JrIcMMZDw=="
+ "firma": "DhPV9v6eRRxR6NJGAgp6z+yGqdpfUsL68WW9qG7qhsgfOdkIrmYKPwww8f81rCDRiJ9IIfAwa4N1WQyovLymBw=="
 }
