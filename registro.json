@@ -1,6 +1,6 @@
 {
  "v": 1,
- "t": 1798547930,
+ "t": 1798547932,
  "licenze": {
   "573a55490144": {
    "s": "rimossa",
@@ -23,10 +23,10 @@
    "liv": 1
   },
   "9bc3ea789145": {
-   "s": "attiva",
+   "s": "sospesa",
    "scade": 65535,
    "liv": 1
   }
  },
- "firma": "XcR8b/UlPyRfXbiTxDsA5wD18QVNbFtz21mn4spTqAuIQ8pgPEvPHueDNw27lXqWb70JbwGkmlI0G6PemIe3CQ=="
+ "firma": "YNkNcZI/OIHJ+DX2o2UiXZ5eYh/cR63AIopn/OMTrigCAyQucAly5IPFhPZ2Ed9Ni+JwmHNUITIB/VZ9UjKFAA=="
 }
